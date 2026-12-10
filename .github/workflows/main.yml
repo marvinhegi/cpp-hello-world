@@ -1,0 +1,11 @@
+
+name: Main Workflow
+
+on: push
+
+jobs:
+  workflow_1:
+    uses: ./.github/workflows/workflow_1.yml
+
+  workflow_2:
+    uses: ./.github/workflows/workflow_2.yml

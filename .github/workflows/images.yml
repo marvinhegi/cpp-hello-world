@@ -1,0 +1,27 @@
+
+name: Different Images
+
+on: push
+
+jobs:
+  hi_alpine:
+    runs-on: ubuntu-latest
+    container:
+      image: alpine
+    steps:
+      - name: Hello Alpine
+        run: echo "Hello from Alpine"
+
+  hi_busybox:
+    runs-on: ubuntu-latest
+    container:
+      image: busybox
+    steps:
+      - name: Hello BusyBox
+        run: echo "Hello from BusyBox"
+
+  hi_default:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Hello Ubuntu
+        run: echo "Hello from Ubuntu"
